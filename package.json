@@ -7,8 +7,8 @@
     "dev": "vp dev",
     "build": "vp build",
     "preview": "vp preview",
-    "api": "node --watch server/index.js",
-    "prepare": "vp config"
+    "prepare": "vp config",
+    "api": "node --watch server/index.js"
   },
   "dependencies": {
     "dotenv": "^18.0.10",
